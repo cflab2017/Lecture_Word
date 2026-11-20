@@ -7,7 +7,7 @@ import win32com.client as win32
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DST = r"D:\WebSite\WebSite\Website_Codingnow\public\lectures\word"
+DST = r"F:\_GIT_Projects\05_content\content_hub\homepage\public\lectures\word"
 S = lambda n: Image.open(os.path.join(HERE, "shots", n))
 out = {
     "basic-04-enters.png": S("s2_practice_enters.png").crop((8, 44, 1192, 845)),   # 편집 기호 켬 — 첫 단락 뒤 줄줄이 ¶ · 상태 표시줄 1/3 페이지
