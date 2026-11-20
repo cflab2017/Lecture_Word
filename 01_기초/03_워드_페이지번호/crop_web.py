@@ -5,7 +5,7 @@ import pymupdf
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DST = r"D:\WebSite\WebSite\Website_Codingnow\public\lectures\word"
+DST = r"F:\_GIT_Projects\05_content\content_hub\homepage\public\lectures\word"
 TMP = sys.argv[1]
 S = lambda n: Image.open(os.path.join(HERE, "shots", n))
 out = {}

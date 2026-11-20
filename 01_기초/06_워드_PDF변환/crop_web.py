@@ -6,7 +6,7 @@ import pymupdf
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DST = r"D:\WebSite\WebSite\Website_Codingnow\public\lectures\word"
+DST = r"F:\_GIT_Projects\05_content\content_hub\homepage\public\lectures\word"
 TOP = 44
 RED = (220, 30, 30)
 FONT = ImageFont.truetype(r"C:\Windows\Fonts\malgunbd.ttf", 26)

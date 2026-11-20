@@ -3,7 +3,7 @@ import os
 from PIL import Image, ImageDraw
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DST = r"D:\WebSite\WebSite\Website_Codingnow\public\lectures\word"
+DST = r"F:\_GIT_Projects\05_content\content_hub\homepage\public\lectures\word"
 S = lambda n: Image.open(os.path.join(HERE, "shots", n))
 out = {}
 out["basic-02-doc.png"] = S("s1_first.png").crop((8, 182, 1005, 525))          # 눈금자 + 세 단락(편집 기호 표시)

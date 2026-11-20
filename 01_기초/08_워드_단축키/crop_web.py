@@ -8,8 +8,8 @@ import win32com.client as win32
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DST = r"D:\WebSite\content_hub\homepage\public\word_tmp"
-DST = r"D:\WebSite\content_hub\homepage\public\lectures\word"
+DST = r"F:\_GIT_Projects\05_content\content_hub\homepage\public\word_tmp"
+DST = r"F:\_GIT_Projects\05_content\content_hub\homepage\public\lectures\word"
 Z = 1.5
 
 
