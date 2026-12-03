@@ -1,0 +1,224 @@
+{
+ "version": "16.0 build 16.0.20625",
+ "normal": {
+  "font": "맑은 고딕",
+  "font_fareast": "+본문 한글",
+  "size": 11.0,
+  "alignment": 0,
+  "spacing_pt": 0.0,
+  "scaling_pct": 100,
+  "kerning_pt": 1.0,
+  "page_mm": [
+   210.0,
+   297.0
+  ],
+  "margin_lr_mm": [
+   25.4,
+   25.4
+  ],
+  "text_width_pt": 451.3
+ },
+ "practice_text": "올해 마지막 정기 걷기는 12월 19일(토) 오전 9시 30분에 시민공원 정문에서 출발합니다. 코스는 호수 둘레길 6km이고, 걷기가 끝나면 근처 식당에서 송년 점심을 함께합니다. 점심값은 회비에서 냅니다. 참석 여부는 12월 15일까지 총무에게 전화로 알려 주세요.",
+ "default": {
+  "lines": 4,
+  "line_chars": [
+   50,
+   48,
+   49,
+   2
+  ],
+  "last_line": "요."
+ },
+ "condensed": {
+  "좁게 0.1pt": {
+   "lines": 3,
+   "first_line_chars": 53,
+   "last_line": "심값은 회비에서 냅니다. 참석 여부는 12월 15일까지 총무에게 전화로 알려 주세요.",
+   "read_back": [
+    -0.10000000149011612,
+    100
+   ]
+  },
+  "좁게 0.2pt": {
+   "lines": 3,
+   "first_line_chars": 53,
+   "last_line": "값은 회비에서 냅니다. 참석 여부는 12월 15일까지 총무에게 전화로 알려 주세요.",
+   "read_back": [
+    -0.20000000298023224,
+    100
+   ]
+  },
+  "좁게 0.3pt": {
+   "lines": 3,
+   "first_line_chars": 54,
+   "last_line": "은 회비에서 냅니다. 참석 여부는 12월 15일까지 총무에게 전화로 알려 주세요.",
+   "read_back": [
+    -0.30000001192092896,
+    100
+   ]
+  },
+  "좁게 0.4pt": {
+   "lines": 3,
+   "first_line_chars": 54,
+   "last_line": "회비에서 냅니다. 참석 여부는 12월 15일까지 총무에게 전화로 알려 주세요.",
+   "read_back": [
+    -0.4000000059604645,
+    100
+   ]
+  },
+  "좁게 0.5pt": {
+   "lines": 3,
+   "first_line_chars": 55,
+   "last_line": "비에서 냅니다. 참석 여부는 12월 15일까지 총무에게 전화로 알려 주세요.",
+   "read_back": [
+    -0.5,
+    100
+   ]
+  },
+  "좁게 0.75pt": {
+   "lines": 3,
+   "first_line_chars": 57,
+   "last_line": "냅니다. 참석 여부는 12월 15일까지 총무에게 전화로 알려 주세요.",
+   "read_back": [
+    -0.75,
+    100
+   ]
+  },
+  "좁게 1.0pt": {
+   "lines": 3,
+   "first_line_chars": 60,
+   "last_line": "참석 여부는 12월 15일까지 총무에게 전화로 알려 주세요.",
+   "read_back": [
+    -1.0,
+    100
+   ]
+  }
+ },
+ "expanded": {
+  "넓게 0.5pt": {
+   "lines": 4,
+   "first_line_chars": 48,
+   "last_line": "로 알려 주세요.",
+   "read_back": [
+    0.5,
+    100
+   ]
+  },
+  "넓게 1.0pt": {
+   "lines": 4,
+   "first_line_chars": 46,
+   "last_line": "무에게 전화로 알려 주세요.",
+   "read_back": [
+    1.0,
+    100
+   ]
+  },
+  "넓게 2.0pt": {
+   "lines": 4,
+   "first_line_chars": 41,
+   "last_line": "여부는 12월 15일까지 총무에게 전화로 알려 주세요.",
+   "read_back": [
+    2.0,
+    100
+   ]
+  }
+ },
+ "scaling": {
+  "배율 99%": {
+   "lines": 3,
+   "first_line_chars": 53,
+   "last_line": "심값은 회비에서 냅니다. 참석 여부는 12월 15일까지 총무에게 전화로 알려 주세요.",
+   "read_back": [
+    0.0,
+    99
+   ]
+  },
+  "배율 98%": {
+   "lines": 3,
+   "first_line_chars": 53,
+   "last_line": "심값은 회비에서 냅니다. 참석 여부는 12월 15일까지 총무에게 전화로 알려 주세요.",
+   "read_back": [
+    0.0,
+    98
+   ]
+  },
+  "배율 97%": {
+   "lines": 3,
+   "first_line_chars": 53,
+   "last_line": "값은 회비에서 냅니다. 참석 여부는 12월 15일까지 총무에게 전화로 알려 주세요.",
+   "read_back": [
+    0.0,
+    97
+   ]
+  },
+  "배율 95%": {
+   "lines": 3,
+   "first_line_chars": 54,
+   "last_line": "회비에서 냅니다. 참석 여부는 12월 15일까지 총무에게 전화로 알려 주세요.",
+   "read_back": [
+    0.0,
+    95
+   ]
+  },
+  "배율 90%": {
+   "lines": 3,
+   "first_line_chars": 57,
+   "last_line": "냅니다. 참석 여부는 12월 15일까지 총무에게 전화로 알려 주세요.",
+   "read_back": [
+    0.0,
+    90
+   ]
+  }
+ },
+ "title_width": {
+  "chars": 18,
+  "간격 0pt": 149.2,
+  "간격 2pt": 193.5,
+  "간격 4pt": 237.8
+ },
+ "justify_spaces": {
+  "양쪽 맞춤": {
+   "first_line_spaces": 4,
+   "space_pt": [
+    13.5,
+    13.5,
+    13.5,
+    13.5
+   ],
+   "avg": 13.5,
+   "first_line": "참가 신청은 모임 누리집 https://walk-club.example.com/2026/december-year-end-"
+  },
+  "왼쪽 맞춤": {
+   "first_line_spaces": 4,
+   "space_pt": [
+    6.0,
+    5.25,
+    6.0,
+    5.25
+   ],
+   "avg": 5.62,
+   "first_line": "참가 신청은 모임 누리집 https://walk-club.example.com/2026/december-year-end-"
+  }
+ },
+ "shortcuts": {
+  "Ctrl+D": "FormatFont",
+  "Ctrl+Shift+F": "Font",
+  "Ctrl+]": "GrowFontOnePoint",
+  "Ctrl+[": "ShrinkFontOnePoint",
+  "Ctrl+Shift+>": "GrowFont",
+  "Ctrl+Shift+<": "ShrinkFont",
+  "Ctrl+Space": "ResetChar",
+  "Alt+Shift+N": "MailMergeToDoc",
+  "Alt+Shift+W": "(없음)",
+  "Alt+Shift+J": "(없음)",
+  "Alt+Shift+K": "MailMergeCheck"
+ },
+ "labels": {
+  "GroupFont": "글꼴​​",
+  "FontDialog": "글꼴​​...",
+  "FontSizeIncreaseWord": "글꼴 크기 늘림",
+  "FontSizeDecreaseWord": "글꼴 크기 줄임",
+  "ClearFormatting": "서식 지우기",
+  "TabHome": "홈"
+ }
+}
